@@ -1,4 +1,4 @@
-# 🖤 SHADOW_HEX
+# SHADOW_HEX
 
 ### 🔍 Digital Forensics \| Cybersecurity \| Ethical Hacking
 
@@ -47,7 +47,7 @@ Forensics, Cybersecurity, Ethical Hacking, and Digital Investigation.
 <img src="https://img.shields.io/badge/Ethical_Hacking-Penetration_Testing-00FF00?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Ethical Hacking" />
 <img src="https://img.shields.io/badge/Web_Application_Security-Web_Security-4169E1?style=for-the-badge&logo=owasp&logoColor=white" alt="Web Application Security" />
 
-<h4 id="My_Projects" align=''> My Projects </h4>
+<h4 id="My_Projects_and_articles" align=''> My Projects and articles </h4>
 
 <br>
 
